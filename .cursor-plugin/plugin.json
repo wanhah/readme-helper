@@ -1,0 +1,11 @@
+
+{
+  "name": "readme-helper",
+  "version": "0.1.0",
+  "description": "Generate clear, structured README.md files for software projects.",
+  "keywords": [
+    "readme",
+    "documentation",
+    "project-setup"
+  ]
+}
