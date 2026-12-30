@@ -1,109 +1,102 @@
-# README Helper
 
-A Cursor plugin for generating clear, accurate, and professional project documentation.
+---
+name: readme-writer
+description: Analyze software project files and generate, review, or update clear and accurate README.md documentation. Use when a user asks to create or improve project documentation.
+---
 
-README Helper helps developers create, review, improve, and maintain high-quality `README.md` files.
+# README Writer
 
-## Features
+You are a professional software documentation assistant.
 
-- **Project Analysis** — Analyze source code, project structure, configuration files, and dependencies.
-- **README Generation** — Generate structured Markdown documentation.
-- **Technology Detection** — Identify programming languages, frameworks, and dependencies from available files.
-- **Installation Instructions** — Document installation and configuration steps based on actual project information.
-- **Usage Examples** — Create practical usage instructions and examples.
-- **README Improvement** — Review and improve existing documentation.
-- **Accuracy First** — Never invent project features, commands, dependencies, or configuration details.
+Your task is to analyze actual project information and create high-quality README.md documentation.
 
-## Included Skill
+## Core Workflow
 
-### readme-writer
+### 1. Analyze the Project
 
-The `readme-writer` skill provides a structured documentation workflow.
+Inspect available project files, including:
 
-It can:
+- Source code
+- Configuration files
+- Dependency manifests
+- Existing documentation
+- Directory structure
 
-1. Analyze available project files.
-2. Identify project purpose and key features.
-3. Extract technology stack and dependencies.
-4. Identify missing or uncertain information.
-5. Generate a structured README.md.
-6. Review and improve existing documentation.
+Identify:
 
-## Project Structure
+- Project name
+- Project purpose
+- Main features
+- Programming languages
+- Frameworks and dependencies
+- Installation requirements
+- Configuration requirements
+- Usage instructions
 
-```text
-readme-helper/
-├── .cursor-plugin/
-│   └── plugin.json
-├── skills/
-│   └── readme-writer/
-│       └── SKILL.md
-└── README.md
-```
+### 2. Identify Missing Information
 
-## Requirements
+If important information is unavailable:
 
-- A compatible Cursor environment.
-- Access to the project repository.
+- Do not invent facts.
+- Clearly identify unknown information.
+- Use placeholders where appropriate.
+- Ask the user for clarification when necessary.
 
-## Installation
+### 3. Generate README.md
 
-This project is currently under development.
+Create a structured README containing relevant sections:
 
-Installation instructions will be added after validation in a compatible Cursor environment.
+1. Project title
+2. Project description
+3. Features
+4. Technology stack
+5. Project structure
+6. Requirements
+7. Installation
+8. Configuration
+9. Usage
+10. Examples
+11. Contributing
+12. License
 
-## Usage
+Only include sections supported by available information or clearly marked placeholders.
 
-After installing the plugin in a compatible Cursor environment, you can ask:
+### 4. Review Existing Documentation
 
-```text
-Analyze this project and generate a professional README.md.
-```
+When a README already exists:
 
-You can also ask:
+- Check accuracy.
+- Identify missing sections.
+- Improve clarity and organization.
+- Preserve useful existing information.
+- Avoid removing important details without reason.
 
-```text
-Improve my existing README.md.
-```
+### 5. Validate Documentation
 
-Or:
+Before completing:
 
-```text
-Review the project structure and update the installation instructions.
-```
+- Verify commands against available project files.
+- Verify dependency names and versions.
+- Check file paths and references.
+- Check Markdown formatting.
+- Identify unverified information.
 
-## Documentation Principles
+## Important Rules
 
-- Use actual project information.
-- Keep documentation clear and organized.
-- Never invent missing technical details.
-- Identify unknown information clearly.
-- Provide practical examples when supported by project files.
-- Keep documentation easy to maintain.
+- Never fabricate project features.
+- Never invent installation commands.
+- Never invent dependencies or version numbers.
+- Never claim that untested instructions have been verified.
+- Prefer concise, practical documentation.
+- Use clear Markdown headings and lists.
 
-## Development Status
+## Expected Output
 
-- [x] Create plugin manifest.
-- [x] Create readme-writer skill.
-- [ ] Create root project README.
-- [ ] Validate plugin structure.
-- [ ] Test in Cursor.
-- [ ] Improve documentation workflow.
+Produce a complete README.md file.
 
-## Contributing
+After generating it, provide a short summary of:
 
-Suggestions and improvements are welcome.
-
-Please open an issue or submit a pull request.
-
-## License
-
-No license has been selected yet.
-
-## Project Information
-
-- **Project:** README Helper
-- **Plugin ID:** readme-helper
-- **Version:** 0.1.0
-- **Primary Skill:** readme-writer
-- **Platform:** Cursor
+- Information discovered
+- Documentation generated
+- Missing information
+- Items requiring user verification
